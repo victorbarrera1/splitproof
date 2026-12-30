@@ -1,0 +1,470 @@
+{
+  "row": {
+    "accuracy": {
+      "mean": 0.984368932038835,
+      "std": 0.0008898205232923929,
+      "variance": 7.917805636723479e-07
+    },
+    "balanced_accuracy": {
+      "mean": 0.9851741165769479,
+      "std": 0.0008499527513178893,
+      "variance": 7.224196794728498e-07
+    },
+    "mean_test_fraction": 0.20001941936110298,
+    "mean_shared_subjects": 30.0,
+    "runs": [
+      {
+        "split": "row",
+        "seed": 11,
+        "accuracy": 0.9844660194174757,
+        "balanced_accuracy": 0.9854107447372459,
+        "train_rows": 8239,
+        "test_rows": 2060,
+        "test_fraction": 0.200019419361103,
+        "shared_subjects": 30
+      },
+      {
+        "split": "row",
+        "seed": 23,
+        "accuracy": 0.9859223300970874,
+        "balanced_accuracy": 0.9866046864266508,
+        "train_rows": 8239,
+        "test_rows": 2060,
+        "test_fraction": 0.200019419361103,
+        "shared_subjects": 30
+      },
+      {
+        "split": "row",
+        "seed": 37,
+        "accuracy": 0.9844660194174757,
+        "balanced_accuracy": 0.9852009663222902,
+        "train_rows": 8239,
+        "test_rows": 2060,
+        "test_fraction": 0.200019419361103,
+        "shared_subjects": 30
+      },
+      {
+        "split": "row",
+        "seed": 51,
+        "accuracy": 0.983495145631068,
+        "balanced_accuracy": 0.9841347965621302,
+        "train_rows": 8239,
+        "test_rows": 2060,
+        "test_fraction": 0.200019419361103,
+        "shared_subjects": 30
+      },
+      {
+        "split": "row",
+        "seed": 79,
+        "accuracy": 0.983495145631068,
+        "balanced_accuracy": 0.9845193888364223,
+        "train_rows": 8239,
+        "test_rows": 2060,
+        "test_fraction": 0.200019419361103,
+        "shared_subjects": 30
+      }
+    ]
+  },
+  "subject": {
+    "accuracy": {
+      "mean": 0.9515596075737743,
+      "std": 0.012046737113911563,
+      "variance": 0.00014512387509169427
+    },
+    "balanced_accuracy": {
+      "mean": 0.952235348563099,
+      "std": 0.011524007005321624,
+      "variance": 0.00013280273745870186
+    },
+    "mean_test_fraction": 0.19561122439071751,
+    "mean_shared_subjects": 0.0,
+    "runs": [
+      {
+        "split": "subject",
+        "seed": 11,
+        "accuracy": 0.9321518987341773,
+        "balanced_accuracy": 0.9349262096337814,
+        "train_rows": 8324,
+        "test_rows": 1975,
+        "test_fraction": 0.19176619089231964,
+        "shared_subjects": 0
+      },
+      {
+        "split": "subject",
+        "seed": 23,
+        "accuracy": 0.9557904853435848,
+        "balanced_accuracy": 0.9611624387819644,
+        "train_rows": 8218,
+        "test_rows": 2081,
+        "test_fraction": 0.2020584522769201,
+        "shared_subjects": 0
+      },
+      {
+        "split": "subject",
+        "seed": 37,
+        "accuracy": 0.9436545550289626,
+        "balanced_accuracy": 0.9418349889856543,
+        "train_rows": 8400,
+        "test_rows": 1899,
+        "test_fraction": 0.18438683367317216,
+        "shared_subjects": 0
+      },
+      {
+        "split": "subject",
+        "seed": 51,
+        "accuracy": 0.9620557156580212,
+        "balanced_accuracy": 0.9613458863957959,
+        "train_rows": 8217,
+        "test_rows": 2082,
+        "test_fraction": 0.2021555490824352,
+        "shared_subjects": 0
+      },
+      {
+        "split": "subject",
+        "seed": 79,
+        "accuracy": 0.9641453831041258,
+        "balanced_accuracy": 0.9619072190182996,
+        "train_rows": 8263,
+        "test_rows": 2036,
+        "test_fraction": 0.19768909602874066,
+        "shared_subjects": 0
+      }
+    ]
+  },
+  "metadata": {
+    "rows": 10299,
+    "features": 561,
+    "subjects": 30,
+    "seeds": [
+      11,
+      23,
+      37,
+      51,
+      79
+    ],
+    "activity_names": [
+      "WALKING",
+      "WALKING_UPSTAIRS",
+      "WALKING_DOWNSTAIRS",
+      "SITTING",
+      "STANDING",
+      "LAYING"
+    ],
+    "confusion_counts": {
+      "row": [
+        [
+          1714,
+          1,
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          1542,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1402,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0,
+          1693,
+          79,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          59,
+          1846,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          1942
+        ]
+      ],
+      "subject": [
+        [
+          1718,
+          10,
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          58,
+          1414,
+          48,
+          0,
+          0,
+          0
+        ],
+        [
+          21,
+          18,
+          1348,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          1581,
+          128,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          180,
+          1656,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          7,
+          0,
+          1871
+        ]
+      ]
+    },
+    "split_subjects": {
+      "11": {
+        "row_test_subjects": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "subject_test_subjects": [
+          4,
+          7,
+          9,
+          12,
+          16,
+          27
+        ]
+      },
+      "23": {
+        "row_test_subjects": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "subject_test_subjects": [
+          5,
+          11,
+          16,
+          17,
+          21,
+          22
+        ]
+      },
+      "37": {
+        "row_test_subjects": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "subject_test_subjects": [
+          1,
+          6,
+          7,
+          8,
+          10,
+          29
+        ]
+      },
+      "51": {
+        "row_test_subjects": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "subject_test_subjects": [
+          3,
+          8,
+          9,
+          24,
+          25,
+          28
+        ]
+      },
+      "79": {
+        "row_test_subjects": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "subject_test_subjects": [
+          1,
+          6,
+          8,
+          15,
+          23,
+          30
+        ]
+      }
+    },
+    "model": "StandardScaler + LogisticRegression(C=1.0, max_iter=1000, solver=lbfgs)",
+    "test_size": 0.2
+  }
+}
